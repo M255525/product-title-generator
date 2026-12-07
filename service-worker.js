@@ -1,5 +1,5 @@
-var CACHE_NAME = 'ptg-cache-v2';
-var CORE_ASSETS = ['./', './index.html', './manual.html'];
+var CACHE_NAME = 'ptg-cache-v3';
+var CORE_ASSETS = ['./', './index.html', './feedback.js', './manual.html'];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
